@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "stasisrods",
+  "version": "${version}",
+  "name": "Stasis Rods",
+  "description": "One-use fishing rods: Stasis, Rain, Orbital TNT (Nuke Shot) and Stab Shot.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.stasisrods.StasisRods"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
